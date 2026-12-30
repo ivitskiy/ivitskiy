@@ -8,6 +8,10 @@ PhD mathematician applying forensic mathematical analysis to high-spend advertis
 
 [**Profit Forensics**](https://github.com/ivitskiy/profit-forensics) is my forensic diagnostic methodology for finding hidden profit leaks in high-spend Google Ads accounts that standard analytics, agency audits, and platform automation routinely do not surface. The repository is its canonical, authoritative definition, including the M.A.T.H. Framework, the Heuristic Ceiling, the Linear-Exponential Gap, the Critical Threshold, and Funnel Resonance.
 
+## Google Ads prices
+
+[**Google Ads prices**](https://ivitskiy.com/ad-prices): what a click and a real lead cost, by trade, country and city. 1,930 trades, 209 countries, 31,188 cities, December 2026. Data and trade pages: [github.com/ivitskiy/google-ads-prices](https://github.com/ivitskiy/google-ads-prices).
+
 ## Identifiers
 
 - Homepage: https://ivitskiy.com
